@@ -14,3 +14,16 @@ python -m pip install requests pandas
 # Exports all installed packages and exact versions to requirements.txt
 python -m pip freeze > requirements.txt
 ```
+
+## How to use this project
+1. Copy the .env-example file and update variables
+
+```bash
+cp .env-example .env
+```
+
+2. Run PostgreSQL in Docker
+
+```bash
+docker compose up -d
+```
