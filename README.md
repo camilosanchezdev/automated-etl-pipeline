@@ -37,3 +37,9 @@ cp .env-example .env
 ```bash
 docker compose up -d
 ```
+
+## Run project
+
+```bash
+uvicorn app.main:app --reload
+```
